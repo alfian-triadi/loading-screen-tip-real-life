@@ -9,6 +9,7 @@ TIP = (
 
 
 def main() -> None:
+    assert len(TIP.split()) <= 25, "tip must stay within 25 words"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(TIP + "\n")
